@@ -11,7 +11,26 @@ This document outlines the data and computational requirements for participating
 
 ### Data Requirements
 
+Mandatory Fields:
+self reported race
+gender
+age
+
+
+
+Optional Fields:
+scanner type
+finding vs no finding
+
+
+
 1. Chest X-rays with self reported race labels
+0 - Black
+1 - Asian 
+2 - Hispanic (if reliable)
+3 - White 
+4 - indigenous populations 
 
-
-
+pull analysis, FL in phases with different modalities
+sample IRB - ask john 
+code for preparing data for nvflare
