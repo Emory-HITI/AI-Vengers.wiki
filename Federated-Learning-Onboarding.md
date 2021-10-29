@@ -1,5 +1,6 @@
-## Federated Learning (AI-Vengers Assemble)
+# Federated Learning (AI-Vengers Assemble)
 
+## Phase 1: CXR
 
 This document outlines the data and computational requirements for participating in the AI-Vengers Federated Learning effort. 
 
@@ -12,25 +13,18 @@ This document outlines the data and computational requirements for participating
 ### Data Requirements
 
 Mandatory Fields:
-self reported race
-gender
-age
-
-
+- Self Reported Race  
+- Gender  
+- Age 
 
 Optional Fields:
-scanner type
-finding vs no finding
+- Scanner Type
+- Finding vs No Finding
 
+#### Label Format
 
-
-1. Chest X-rays with self reported race labels
 0 - Black
 1 - Asian 
 2 - Hispanic (if reliable)
 3 - White 
-4 - indigenous populations 
-
-pull analysis, FL in phases with different modalities
-sample IRB - ask john 
-code for preparing data for nvflare
+4 - Indigenous Populations 
